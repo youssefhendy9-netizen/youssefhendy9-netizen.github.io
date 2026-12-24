@@ -451,8 +451,7 @@
 
       <div class="profile-links reveal d4">
         <a href="https://tryhackme.com/p/USIF" target="_blank"><i class="fa-solid fa-terminal"></i> TryHackMe Profile</a>
-        <a href="https://hackenproof.com" target="_blank" class="pink"><i class="fa-solid fa-bug"></i> HackenProof Profile</a>
-      </div>
+             </div>
     </div>
     <div class="scroll-cue"><span>SCROLL</span><i class="fa-solid fa-chevron-down"></i></div>
   </section>
@@ -547,17 +546,15 @@
       </div>
 
       <div class="card accent-pink reveal">
-        <h3><i class="fa-solid fa-bug" style="color:var(--pink);"></i> Reflected Cross-Site Scripting (XSS) — Production Media Platforms</h3>
+        <h3><i class="fa-solid fa-bug" style="color:var(--pink);"></i> Reflected Cross-Site Scripting (XSS) — Cinema Ticketing Site</h3>
         <div class="scenario-box">
           <strong><i class="fa-solid fa-bug"></i> Discovery Scenario &amp; Technical Methodology:</strong><br>
-          1. <strong>Reconnaissance &amp; Mapping:</strong> Conducted a black-box web vulnerability assessment targeting dynamic search and filtering endpoints.<br>
-          2. <strong>Bypassing Filters &amp; Payload Injection:</strong> Identified unescaped user inputs in URL parameters. Crafting custom HTML/JavaScript payloads circumvented baseline WAF rules.<br>
-          3. <strong>Impact Validation:</strong> Demonstrated arbitrary script execution in the context of the user's browser, proving vulnerability to session hijacking, credential theft, and DOM redirection.
-        </div>
+          1. <strong>Reconnaissance &amp; Mapping:</strong> Black-box testing of the site search, looking at how the search term is handled in the response.<br>
+ 2. <strong>Payload Injection:</strong> The search parameter was written back into the page without output encoding, so an SVG onload payload placed in the search term executed as script.<br>
+ 3. <strong>Impact Validation:</strong> Script ran in the page context. The cookie test returned analytics cookies only, so the finding did not reach a session cookie and did not lead to account takeover.</div>
         <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:1rem;">
-          <a href="https://drive.google.com/drive/folders/1N6_PfA9KeVIAft66Vsv2NH4rn7up11oz?usp=drive_link" target="_blank" class="btn btn-green"><i class="fa-solid fa-folder-open"></i> View Top Cima XSS PoC</a>
-          <a href="https://drive.google.com/file/d/1PGdCwWcE_a2bccm5t3gmwoPYagihwBlk/view?usp=drive_link" target="_blank" class="btn"><i class="fa-solid fa-file-image"></i> View Second XSS PoC</a>
-        </div>
+          <a href="https://drive.google.com/drive/folders/1N6_PfA9KeVIAft66Vsv2NH4rn7up11oz?usp=drive_link" target="_blank" class="btn btn-green"><i class="fa-solid fa-folder-open"></i> View the XSS PoC</a>
+ </div>
       </div>
     </div>
   </section>
